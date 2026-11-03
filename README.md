@@ -13,4 +13,4 @@ A página foi construída sem frameworks, focando em performance e em uma interf
 * **JavaScript (Vanilla):** Lógica simples para alternância de menus e exibição dinâmica dos links de afiliados na mesma tela, garantindo uma navegação fluida.
 
 ## 🔌 Sobre a IonTech
-A IonTech é minha frente de atuação autônoma voltada para a manutenção de equipamentos eletrônicos (como consoles e computadores). É onde a precisão e a lógica que aplico escrevendo código se encontram com a prática de diagnósticos e reparos na bancada.
+A IonTech é minha frente de atuação autônoma voltada para a manutenção de equipamentos eletrônicos, como consoles, notebooks e computadores.
